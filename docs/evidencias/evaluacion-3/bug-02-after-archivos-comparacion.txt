@@ -1,0 +1,5 @@
+# Resultado after de captura con escena virtual configurada
+# Capturado: 2026-12-10T15:30:15
+{"kind": "original-after", "remote": "/data/user/0/host.exp.exponent/cache/ExperienceData/%40anonymous%2Fhazlo-d9041e85-5882-4fdb-887b-4d8f29a026a4/Camera/2d5f2a52-7d77-4cce-a5b4-8e13bbd8b30a.jpg", "local": "bug-02-after-original.jpg", "bytes": 9855, "sha256": "64b5cc94c8670f4162c9883f95b4437c2115f6d44ec9cde857662a6b59a6d91d", "jpeg_soi": "ffd8", "jpeg_eoi": "ffd9"}
+{"kind": "persistido-after", "remote": "/data/user/0/host.exp.exponent/files/ExperienceData/%40anonymous%2Fhazlo-d9041e85-5882-4fdb-887b-4d8f29a026a4/task-images/1796927376338.jpg", "local": "bug-02-after-persistido.jpg", "bytes": 9855, "sha256": "64b5cc94c8670f4162c9883f95b4437c2115f6d44ec9cde857662a6b59a6d91d", "jpeg_soi": "ffd8", "jpeg_eoi": "ffd9"}
+byte_equal=True

@@ -1,0 +1,78 @@
+{
+  "device": "emulator-5554",
+  "android": "14 / API 34",
+  "appium": "4.1.0",
+  "driver": "uiautomator2@10.8.0",
+  "screenshots": "docs/evidencias/evaluacion-3/capturas-appium",
+  "results": [
+    {
+      "id": "TC-01",
+      "name": "login-exitoso",
+      "expected": "La sesión válida muestra la pantalla principal de Hazlo.",
+      "status": "falló",
+      "obtained": "No apareció el elemento accessibility id=Usuario en 20000 ms.",
+      "screenshot": "TC-01-login-exitoso.png",
+      "failureScreenshot": "TC-01-login-exitoso-fallo.png"
+    },
+    {
+      "id": "TC-02",
+      "name": "login-incorrecto",
+      "expected": "Las credenciales incorrectas muestran un error y no abren la lista.",
+      "status": "aprobado",
+      "obtained": "Se mostró el error de credenciales y la sesión no se abrió.",
+      "screenshot": "TC-02-login-incorrecto.png"
+    },
+    {
+      "id": "TC-03",
+      "name": "crear-tarea",
+      "expected": "Una tarea válida aparece en la lista después de guardarla.",
+      "status": "aprobado",
+      "obtained": "La tarea E2E TC-03 apareció en Tus tareas.",
+      "screenshot": "TC-03-crear-tarea.png"
+    },
+    {
+      "id": "TC-04",
+      "name": "validacion-campos-obligatorios",
+      "expected": "Guardar tarea permanece deshabilitado sin título ni descripción.",
+      "status": "aprobado",
+      "obtained": "Guardar tarea permaneció deshabilitado y se mostró la ayuda de validación.",
+      "screenshot": "TC-04-validacion-campos-obligatorios.png"
+    },
+    {
+      "id": "TC-05",
+      "name": "editar-tarea",
+      "expected": "Editar conserva la tarea y muestra el título y descripción nuevos.",
+      "status": "falló",
+      "obtained": "No apareció el elemento xpath=//*[@text='Guardar cambios'] en 15000 ms.",
+      "screenshot": "TC-05-editar-tarea.png",
+      "failureScreenshot": "TC-05-editar-tarea-fallo.png"
+    },
+    {
+      "id": "TC-06",
+      "name": "eliminar-tarea",
+      "expected": "La confirmación elimina la tarea de la lista.",
+      "status": "falló",
+      "obtained": "Expo Go no mostró Hazlo en estado autenticado ni en pantalla de acceso.",
+      "screenshot": "TC-06-eliminar-tarea.png",
+      "failureScreenshot": "TC-06-eliminar-tarea-fallo.png"
+    },
+    {
+      "id": "TC-07",
+      "name": "persistencia-reinicio",
+      "expected": "Una tarea guardada permanece después de reiniciar Expo Go.",
+      "status": "falló",
+      "obtained": "Expo Go no mostró Hazlo en estado autenticado ni en pantalla de acceso.",
+      "screenshot": "TC-07-persistencia-reinicio.png",
+      "failureScreenshot": "TC-07-persistencia-reinicio-fallo.png"
+    },
+    {
+      "id": "TC-08",
+      "name": "perifericos-permisos-foto-gps",
+      "expected": "La ubicación se registra, la denegación de cámara se informa y la captura fotográfica completa el flujo considerando la limitación visual del emulador.",
+      "status": "falló",
+      "obtained": "Expo Go no mostró Hazlo en estado autenticado ni en pantalla de acceso.",
+      "screenshot": "TC-08-perifericos-permisos-foto-gps.png",
+      "failureScreenshot": "TC-08-perifericos-permisos-foto-gps-fallo.png"
+    }
+  ]
+}

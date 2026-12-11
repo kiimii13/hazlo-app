@@ -1,0 +1,30 @@
+Running 21 checks on your project...
+20/21 checks passed. 1 checks failed. Possible issues detected:
+Use the --verbose flag to see more details about passed checks.
+
+✖ Check that packages match versions required by installed Expo SDK
+
+🔧 Patch version mismatches
+package             expected  found    
+expo                ~57.0.34  57.0.33  
+expo-constants      ~57.0.25  57.0.24  
+expo-location       ~57.0.24  57.0.23  
+expo-router         ~57.0.32  57.0.31  
+expo-splash-screen  ~57.0.12  57.0.11  
+expo-sqlite         ~57.0.7   57.0.5   
+
+Changelogs:
+- expo-constants → https://github.com/expo/expo/blob/sdk-57/packages/expo-constants/CHANGELOG.md
+- expo-location → https://github.com/expo/expo/blob/sdk-57/packages/expo-location/CHANGELOG.md
+- expo-router → https://github.com/expo/expo/blob/sdk-57/packages/expo-router/CHANGELOG.md
+- expo-splash-screen → https://github.com/expo/expo/blob/sdk-57/packages/expo-splash-screen/CHANGELOG.md
+- expo-sqlite → https://github.com/expo/expo/blob/sdk-57/packages/expo-sqlite/CHANGELOG.md
+
+6 packages out of date.
+Advice:
+Use 'npx expo install --check' to review and upgrade your dependencies.
+To ignore specific packages, add them to "expo.install.exclude" in package.json. Learn more: https://expo.fyi/dependency-validation
+
+1 check failed, indicating possible issues with the project.
+
+EXIT_CODE=1

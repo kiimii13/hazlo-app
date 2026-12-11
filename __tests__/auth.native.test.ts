@@ -87,6 +87,19 @@ describe('autenticación nativa', () => {
     await expect(register('ANA', 'otra-clave')).rejects.toThrow('Ese usuario ya existe.');
     await expect(login('ana', 'incorrecta')).rejects.toThrow('Usuario o contraseña incorrectos.');
   });
+  test('rechaza usuarios y contraseñas fuera de las reglas', async () => {
+    await expect(register('ab', 'secreto123')).rejects.toThrow(/entre 3 y 32/);
+    await expect(register('ana', '12345')).rejects.toThrow(/al menos 6/);
+    expect(mockUsers.size).toBe(0);
+  });
+
+  test('invalida una sesión cuyo usuario ya no existe', async () => {
+    mockSession.value = 'missing-user';
+
+    await expect(getCurrentUser()).resolves.toBeNull();
+    expect(mockSession.value).toBeNull();
+  });
+
 
   test('crea la cuenta demo admin solo en desarrollo', async () => {
     (globalThis as typeof globalThis & { __DEV__: boolean }).__DEV__ = true;

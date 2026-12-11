@@ -1,0 +1,19 @@
+# Capturado: 2026-12-10T15:18:16
+# adb devices -l
+
+List of devices attached
+emulator-5554          device product:sdk_gphone64_x86_64 model:sdk_gphone64_x86_64 device:emu64xa transport_id:2
+
+
+# adb -s emulator-5554 emu avd name
+Small_Phone_API_34
+
+# adb shell getprop ro.build.version.release
+14
+
+# adb shell getprop ro.build.version.sdk
+34
+
+# adb shell appops get host.exp.exponent CAMERA
+Uid mode: CAMERA: foreground
+CAMERA: allow; time=+6m58s827ms ago; duration=+2s249ms ago

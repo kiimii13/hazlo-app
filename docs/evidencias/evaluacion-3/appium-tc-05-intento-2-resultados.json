@@ -1,0 +1,20 @@
+{
+  "case": "TC-05",
+  "attempt": "2",
+  "manualState": true,
+  "device": "emulator-5554",
+  "android": "14 / API 34",
+  "appium": "4.1.0",
+  "driver": "uiautomator2@10.8.0",
+  "screenshots": "docs/evidencias/evaluacion-3/capturas-appium/individual/TC-05/intento-2",
+  "results": [
+    {
+      "id": "TC-05",
+      "name": "editar-tarea",
+      "expected": "Editar conserva la tarea y muestra el título y descripción nuevos.",
+      "status": "aprobado",
+      "obtained": "La tarea editada apareció con su nuevo título.",
+      "screenshot": "TC-05-editar-tarea.png"
+    }
+  ]
+}

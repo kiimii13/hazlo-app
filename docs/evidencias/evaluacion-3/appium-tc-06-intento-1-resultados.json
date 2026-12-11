@@ -1,0 +1,20 @@
+{
+  "case": "TC-06",
+  "attempt": "1",
+  "manualState": true,
+  "device": "emulator-5554",
+  "android": "14 / API 34",
+  "appium": "4.1.0",
+  "driver": "uiautomator2@10.8.0",
+  "screenshots": "docs/evidencias/evaluacion-3/capturas-appium/individual/TC-06/intento-1",
+  "results": [
+    {
+      "id": "TC-06",
+      "name": "eliminar-tarea",
+      "expected": "La confirmación elimina la tarea de la lista.",
+      "status": "aprobado",
+      "obtained": "La tarea Preparar cena dejó de aparecer después de confirmar la eliminación.",
+      "screenshot": "TC-06-eliminar-tarea.png"
+    }
+  ]
+}

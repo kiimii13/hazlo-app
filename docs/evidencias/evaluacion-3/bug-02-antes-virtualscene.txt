@@ -1,0 +1,5 @@
+# Capturado: 2026-12-10T15:27:51
+# AVD: Small_Phone_API_34
+OK
+# La tarjeta actual muestra la captura negra previa.
+# La escena virtual aún no fue modificada en esta sesión.

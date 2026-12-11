@@ -1,0 +1,21 @@
+{
+  "case": "TC-08A",
+  "attempt": "1",
+  "manualState": true,
+  "device": "emulator-5554",
+  "android": "14 / API 34",
+  "appium": "4.1.0",
+  "driver": "uiautomator2@10.8.0",
+  "screenshots": "docs/evidencias/evaluacion-3/capturas-appium/individual/TC-08A/intento-1",
+  "results": [
+    {
+      "id": "TC-08A",
+      "name": "captura-adjunto-foto",
+      "expected": "Una fotografía capturada queda adjunta en el formulario de creación.",
+      "status": "falló",
+      "obtained": "No apareció el elemento accessibility id=Adjuntar foto en 15000 ms.",
+      "screenshot": "TC-08A-captura-adjunto-foto.png",
+      "failureScreenshot": "TC-08A-captura-adjunto-foto-fallo.png"
+    }
+  ]
+}

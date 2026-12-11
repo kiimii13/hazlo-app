@@ -1,0 +1,101 @@
+# Requisitos Appium y conexión Android 14 / API 34
+# Capturado: 2026-12-10T16:11:16
+
+## node/npm
+# exit_code: 0
+# node --version && npm --version
+
+v24.21.0
+11.19.0
+
+
+## java
+# exit_code: 0
+# java -version
+
+java version "21.0.12.1" 2026-08-18 LTS
+Java(TM) SE Runtime Environment (build 21.0.12.1+1-LTS-4)
+Java HotSpot(TM) 64-Bit Server VM (build 21.0.12.1+1-LTS-4, mixed mode, sharing)
+
+
+## appium
+# exit_code: 0
+# appium --version
+
+4.1.0
+
+
+## drivers
+# exit_code: 0
+# appium driver list --installed
+
+[36m-[39m Listing installed drivers (rerun with --verbose for more info)
+[32m√[39m Listing installed drivers (rerun with --verbose for more info)
+- uiautomator2@10.8.0 [installed (npm)]
+
+
+## doctor
+# exit_code: 0
+# appium driver doctor uiautomator2
+
+Running 7 doctor checks for the "uiautomator2" driver
+info Doctor ### Starting doctor diagnostics  ###
+info Doctor  ✔ ANDROID_HOME is set to: D:/Android/Sdk
+info Doctor    Checking adb, emulator
+info Doctor      'adb' exists in D:\Android\Sdk\platform-tools\adb.exe
+info Doctor      'emulator' exists in D:\Android\Sdk\emulator\emulator.exe
+info Doctor  ✔ adb, emulator exist in 'D:/Android/Sdk'
+info Doctor  ✔ JAVA_HOME is set to: C:/Program Files/Eclipse Adoptium/jdk-17.0.16.8-hotspot
+info Doctor  ✔ 'bin\java.exe' exists under 'C:/Program Files/Eclipse Adoptium/jdk-17.0.16.8-hotspot'
+WARN Doctor  ✖ bundletool.jar cannot be found
+WARN Doctor  ✖ ffmpeg.exe cannot be found
+WARN Doctor  ✖ gst-launch-1.0.exe and/or gst-inspect-1.0.exe cannot be found
+info Doctor ### Diagnostic completed, 0 required fixes needed, 3 optional fixes possible. ###
+info Doctor 
+info Doctor ### Optional Manual Fixes ###
+info Doctor To fix these optional issues, please do the following manually:
+WARN Doctor  ➜ bundletool.jar is only needed to handle Android App bundles (.aab). Installing .apks bundles does not require it. Please download the binary from https://github.com/google/bundletool/releases/ and store it to any folder listed in the PATH environment variable. Folders that are currently present in PATH: C:\Program Files\Common Files\Oracle\Java\javapath;C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot\bin;C:\app\xnegr\product\21c\dbhomeXE\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\dotnet\;C:\Program Files\Git\cmd;C:\Program Files\Docker\Docker\resources\bin;C:\Program Files\nodejs\;C:\Users\xnegr\AppData\Local\Programs\Python\Python313\Scripts\;C:\Users\xnegr\AppData\Local\Programs\Python\Python313\;C:\Users\xnegr\AppData\Local\Microsoft\WindowsApps;C:\Users\xnegr\AppData\Local\Programs\Microsoft VS Code\bin;C:\laragon\bin\php\php-8.3.16-Win32-vs16-x64;C:\Users\xnegr\AppData\Roaming\npm;C:\Users\xnegr\AppData\Local\Programs\Microsoft VS Code\bin\copilot-shim;D:\Warp\Warp\bin;;C:\Users\xnegr\AppData\Local\omp
+WARN Doctor  ➜ ffmpeg.exe is used to capture screen recordings from the device under test. Please read https://www.ffmpeg.org/download.html.
+WARN Doctor  ➜ gst-launch-1.0.exe and gst-inspect-1.0.exe are only used by the deprecated 'mobile: startScreenStreaming' extension. Prefer 'mobile: startMediaStream', which does not need GStreamer. If you still need the legacy extension, please read https://gstreamer.freedesktop.org/documentation/installing/index.html?gi-language=c.
+info Doctor 
+info Doctor Bye! All issues have been fixed!
+info Doctor 
+
+
+## adb
+# exit_code: 0
+# D:/Android/Sdk/platform-tools/adb.exe devices -l && D:/Android/Sdk/platform-tools/adb.exe -s emulator-5554 shell getprop ro.build.version.release && D:/Android/Sdk/platform-tools/adb.exe -s emulator-5554 shell getprop ro.build.version.sdk && D:/Android/Sdk/platform-tools/adb.exe -s emulator-5554 emu avd name
+
+List of devices attached
+emulator-5554          device product:sdk_gphone64_x86_64 model:sdk_gphone64_x86_64 device:emu64xa transport_id:3
+
+14
+34
+Small_Phone_API_34
+
+OK
+
+
+
+## expo-go
+# exit_code: 0
+# adb -s emulator-5554 shell dumpsys package/activity
+
+    versionCode=444 minSdk=24 targetSdk=36
+    versionName=57.0.9
+    topResumedActivity=ActivityRecord{e4c6e10 u0 host.exp.exponent/.experience.ExperienceActivity t18}
+
+
+## reverse
+# exit_code: 0
+# D:/Android/Sdk/platform-tools/adb.exe -s emulator-5554 reverse --list
+
+host-20 tcp:8100 tcp:8100
+
+
+
+## variables-persistentes
+# reg query HKCU\Environment
+ANDROID_HOME    REG_SZ    D:\Android\Sdk
+ANDROID_SDK_ROOT    REG_SZ    D:\Android\Sdk
+JAVA_HOME    REG_SZ    C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot

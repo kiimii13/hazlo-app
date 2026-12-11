@@ -1,0 +1,15 @@
+
+> hazlo@1.0.0 test
+> jest --runInBand --runInBand __tests__/task-capture.native.test.tsx __tests__/auth.native.test.ts __tests__/tasks.web.test.ts
+
+PASS __tests__/task-capture.native.test.tsx
+PASS __tests__/auth.native.test.ts
+PASS __tests__/tasks.web.test.ts
+
+Test Suites: 3 passed, 3 total
+Tests:       12 passed, 12 total
+Snapshots:   0 total
+Time:        7.723 s
+Ran all test suites matching /__tests__\\task-capture.native.test.tsx|__tests__\\auth.native.test.ts|__tests__\\tasks.web.test.ts/i.
+
+EXIT_CODE=0

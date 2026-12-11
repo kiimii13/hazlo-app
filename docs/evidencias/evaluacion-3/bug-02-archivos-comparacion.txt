@@ -1,0 +1,18 @@
+# Comparación de originales de cámara y archivos persistidos
+# Capturado: 2026-12-10T15:19:30
+# PIL disponible: False
+
+{"kind": "original", "remote": "/data/user/0/host.exp.exponent/cache/ExperienceData/%40anonymous%2Fhazlo-d9041e85-5882-4fdb-887b-4d8f29a026a4/Camera/e34abc13-8983-43aa-9dfb-ffec5ad0a30e.jpg", "local": "original-e34abc13-8983-43aa-9dfb-ffec5ad0a30e.jpg", "bytes": 9703, "sha256": "2032b63e1ab1a76d6394fb9059f9693dd41e7fc8ca3bd9f56e51986af0fc4d19", "jpeg_soi": "ffd8", "jpeg_eoi": "ffd9"}
+{"kind": "original", "remote": "/data/user/0/host.exp.exponent/cache/ExperienceData/%40anonymous%2Fhazlo-d9041e85-5882-4fdb-887b-4d8f29a026a4/Camera/b15e975f-4e7a-4ea6-b233-a1d3af4a768e.jpg", "local": "original-b15e975f-4e7a-4ea6-b233-a1d3af4a768e.jpg", "bytes": 9752, "sha256": "242052e29e8651447ae1f2735c148a3f43cf2049b271c05b70089b481d57bdf2", "jpeg_soi": "ffd8", "jpeg_eoi": "ffd9"}
+{"kind": "original", "remote": "/data/user/0/host.exp.exponent/cache/ExperienceData/%40anonymous%2Fhazlo-d9041e85-5882-4fdb-887b-4d8f29a026a4/Camera/e57ca707-87c8-42ac-b703-82920792fbf2.jpg", "local": "original-e57ca707-87c8-42ac-b703-82920792fbf2.jpg", "bytes": 9799, "sha256": "b4fa0d3e32114ff9a6d1cf879c907eba6a693cf2570a45c593d2065ae7b006f4", "jpeg_soi": "ffd8", "jpeg_eoi": "ffd9"}
+{"kind": "original", "remote": "/data/user/0/host.exp.exponent/cache/ExperienceData/%40anonymous%2Fhazlo-d9041e85-5882-4fdb-887b-4d8f29a026a4/Camera/73e577b2-325a-4bea-898f-b81090bc9713.jpg", "local": "original-73e577b2-325a-4bea-898f-b81090bc9713.jpg", "bytes": 9569, "sha256": "273f7387f337dba76d27b0f0fb7d931c557f132b25b632545197d3b7d17fea2f", "jpeg_soi": "ffd8", "jpeg_eoi": "ffd9"}
+{"kind": "persistido", "remote": "/data/user/0/host.exp.exponent/files/ExperienceData/%40anonymous%2Fhazlo-d9041e85-5882-4fdb-887b-4d8f29a026a4/task-images/1796924260592.jpg", "local": "persistido-1796924260592.jpg", "bytes": 9703, "sha256": "2032b63e1ab1a76d6394fb9059f9693dd41e7fc8ca3bd9f56e51986af0fc4d19", "jpeg_soi": "ffd8", "jpeg_eoi": "ffd9"}
+{"kind": "persistido", "remote": "/data/user/0/host.exp.exponent/files/ExperienceData/%40anonymous%2Fhazlo-d9041e85-5882-4fdb-887b-4d8f29a026a4/task-images/1796924612660.jpg", "local": "persistido-1796924612660.jpg", "bytes": 9752, "sha256": "242052e29e8651447ae1f2735c148a3f43cf2049b271c05b70089b481d57bdf2", "jpeg_soi": "ffd8", "jpeg_eoi": "ffd9"}
+{"kind": "persistido", "remote": "/data/user/0/host.exp.exponent/files/ExperienceData/%40anonymous%2Fhazlo-d9041e85-5882-4fdb-887b-4d8f29a026a4/task-images/1796925629176.jpg", "local": "persistido-1796925629176.jpg", "bytes": 9799, "sha256": "b4fa0d3e32114ff9a6d1cf879c907eba6a693cf2570a45c593d2065ae7b006f4", "jpeg_soi": "ffd8", "jpeg_eoi": "ffd9"}
+{"kind": "persistido", "remote": "/data/user/0/host.exp.exponent/files/ExperienceData/%40anonymous%2Fhazlo-d9041e85-5882-4fdb-887b-4d8f29a026a4/task-images/1796926450199.jpg", "local": "persistido-1796926450199.jpg", "bytes": 9569, "sha256": "273f7387f337dba76d27b0f0fb7d931c557f132b25b632545197d3b7d17fea2f", "jpeg_soi": "ffd8", "jpeg_eoi": "ffd9"}
+
+# Coincidencias SHA-256
+original-e34abc13-8983-43aa-9dfb-ffec5ad0a30e.jpg -> ['persistido-1796924260592.jpg']
+original-b15e975f-4e7a-4ea6-b233-a1d3af4a768e.jpg -> ['persistido-1796924612660.jpg']
+original-e57ca707-87c8-42ac-b703-82920792fbf2.jpg -> ['persistido-1796925629176.jpg']
+original-73e577b2-325a-4bea-898f-b81090bc9713.jpg -> ['persistido-1796926450199.jpg']

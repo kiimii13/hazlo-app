@@ -1,0 +1,18 @@
+# BUG-03 antes de la corrección
+# Capturado: 2026-12-10T15:37:17
+# Comando: npm test -- --runInBand
+# exit_code: 0
+
+
+> hazlo@1.0.0 test
+> jest --runInBand --runInBand
+
+PASS __tests__/task-capture.native.test.tsx
+PASS __tests__/auth.native.test.ts
+PASS __tests__/tasks.native.test.ts
+
+Test Suites: 3 passed, 3 total
+Tests:       10 passed, 10 total
+Snapshots:   0 total
+Time:        7.566 s, estimated 10 s
+Ran all test suites.

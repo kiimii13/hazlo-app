@@ -1,0 +1,39 @@
+[
+  {
+    "step": "status",
+    "httpStatus": 200,
+    "ready": true,
+    "message": "The server is ready to accept new connections"
+  },
+  {
+    "step": "create-session",
+    "httpStatus": 200,
+    "sessionId": "2e57db6a-3ed8-4b94-a96c-90750c8cc648"
+  },
+  {
+    "step": "page-source",
+    "httpStatus": 200,
+    "containsHazlo": false,
+    "containsPhotoButton": true
+  },
+  {
+    "step": "find-element",
+    "httpStatus": 200,
+    "found": true,
+    "elementId": "00000000-0000-01a1-ffff-ffff000000a7"
+  },
+  {
+    "step": "element-displayed",
+    "httpStatus": 200,
+    "value": true
+  },
+  {
+    "step": "screenshot",
+    "httpStatus": 200,
+    "saved": true
+  },
+  {
+    "step": "delete-session",
+    "httpStatus": 200
+  }
+]

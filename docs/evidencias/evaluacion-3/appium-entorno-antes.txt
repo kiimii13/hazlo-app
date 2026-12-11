@@ -1,0 +1,5 @@
+# Capturado: 2026-12-10T16:06:45
+# AVD Android 14 / API 34: Small_Phone_API_34
+# Expo Go versionName: 57.0.9
+# Package: host.exp.exponent
+# Metro TCP 8100: listening on localhost (checked with netstat)

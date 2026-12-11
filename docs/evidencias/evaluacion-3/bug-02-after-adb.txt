@@ -1,0 +1,23 @@
+# Capturado: 2026-12-10T15:31:16
+# adb -s emulator-5554 devices -l
+
+List of devices attached
+emulator-5554          device product:sdk_gphone64_x86_64 model:sdk_gphone64_x86_64 device:emu64xa transport_id:3
+
+
+# adb -s emulator-5554 emu avd name
+
+Small_Phone_API_34
+OK
+
+# adb -s emulator-5554 emu help virtualscene-image
+
+Usage: virtualscene-image <wall|table> [path-to-image].
+If path-to-image is void, restore default image.
+OK
+
+# adb -s emulator-5554 shell appops get host.exp.exponent CAMERA
+
+Uid mode: CAMERA: foreground
+CAMERA: allow; time=+2m2s588ms ago; duration=+24s481ms
+

@@ -1,0 +1,5 @@
+# Inspección SQLite (datos sensibles omitidos)
+# La base `hazlo.db` contiene 2 tareas y 1 usuario local en el emulador.
+# Se conservaron únicamente las URI de las fotografías en la comparación de archivos; no se documentan títulos, descripciones, identificadores de usuario, credenciales ni hashes.
+photoUri persistida: .../task-images/1796926450199.jpg
+photoUri persistida: .../task-images/1796924260592.jpg

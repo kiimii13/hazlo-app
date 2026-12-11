@@ -1,0 +1,20 @@
+{
+  "case": "TC-07",
+  "attempt": "2",
+  "manualState": false,
+  "device": "emulator-5554",
+  "android": "14 / API 34",
+  "appium": "4.1.0",
+  "driver": "uiautomator2@10.8.0",
+  "screenshots": "docs/evidencias/evaluacion-3/capturas-appium/individual/TC-07/intento-2",
+  "results": [
+    {
+      "id": "TC-07",
+      "name": "persistencia-reinicio",
+      "expected": "Una tarea guardada permanece después de reiniciar Expo Go.",
+      "status": "aprobado",
+      "obtained": "Riego hortalizas conservó título y descripción después de reabrir Expo Go.",
+      "screenshot": "TC-07-persistencia-reinicio.png"
+    }
+  ]
+}

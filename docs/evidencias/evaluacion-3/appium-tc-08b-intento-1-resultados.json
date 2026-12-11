@@ -1,0 +1,20 @@
+{
+  "case": "TC-08B",
+  "attempt": "1",
+  "manualState": true,
+  "device": "emulator-5554",
+  "android": "14 / API 34",
+  "appium": "4.1.0",
+  "driver": "uiautomator2@10.8.0",
+  "screenshots": "docs/evidencias/evaluacion-3/capturas-appium/individual/TC-08B/intento-1",
+  "results": [
+    {
+      "id": "TC-08B",
+      "name": "ubicacion-gps",
+      "expected": "La ubicación GPS se obtiene y queda visible en el formulario de creación.",
+      "status": "aprobado",
+      "obtained": "El formulario mostró una ubicación GPS registrada.",
+      "screenshot": "TC-08B-ubicacion-gps.png"
+    }
+  ]
+}

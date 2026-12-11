@@ -1,0 +1,6 @@
+# Capturado: 2026-12-10T15:31:16
+# Inspección SQLite redactada; no se conservan credenciales, hashes ni textos de tareas.
+tasks_with_photo=3
+photo_basename=1796927376338.jpg
+photo_basename=1796926450199.jpg
+photo_basename=1796924260592.jpg

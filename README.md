@@ -9,14 +9,16 @@
 | Asignatura | Aplicaciones Móviles |
 | Sección | 51 |
 | Docente | Boris Belmar |
-| Fecha de entrega Evaluacion 2 | [22/11/2026] |
-
+| Fecha de entrega Evaluacion 3 | [13/12/2026] |
+| Readme actualizado a Evaluacion 3 |
 
 ## 1. Introducción
 
-Hazlo es una aplicación móvil para organizar tareas personales. Permite registrar, consultar, editar y eliminar tareas con un título y una descripción. En Android e iOS también permite adjuntar una foto y registrar la ubicación al crearla. La aplicación usa cuentas locales para separar las tareas por usuario dentro del mismo dispositivo u origen.
+Hazlo es una aplicación móvil orientada a la organización y gestión de tareas personales. Permite crear, consultar, editar y eliminar tareas, adjuntar fotografías y registrar la ubicación geográfica mediante los periféricos del dispositivo móvil. Además, incorpora un sistema de autenticación local que permite gestionar las tareas de manera independiente por usuario.
 
-El proyecto se desarrolló con React Native, Expo y TypeScript. En Android e iOS las tareas se guardan localmente con SQLite; en web se conserva AsyncStorage para mantener la compatibilidad de la superficie actual. No hay servidor ni sincronización entre dispositivos.
+El proyecto se desarrolló con React Native, Expo y TypeScript, utilizando SQLite para el almacenamiento local en Android e iOS y AsyncStorage para mantener la compatibilidad con la versión web. Actualmente, no requiere un servidor ni contempla sincronización entre dispositivos.
+
+Durante su desarrollo se han incorporado progresivamente funcionalidades, mecanismos de seguridad, técnicas de depuración y pruebas automatizadas mediante Jest y Appium. Asimismo, se han implementado auditorías de seguridad y un mecanismo de revisión periódica de vulnerabilidades mediante GitHub Actions, con el propósito de mejorar la calidad, estabilidad y mantenibilidad de la aplicación.
 
 ## 2. Problema y objetivo
 
@@ -303,13 +305,83 @@ Estas nueve capturas corresponden a **pruebas manuales realizadas en Android con
 | Intento de ingreso rechazado | Se muestra el rechazo de un inicio de sesión con credenciales incorrectas. | [Ver captura](docs/capturas/ingreso-errado.png) |
 
 
-## 11. Conclusión
+## 11. Evaluación III — cierre documental y técnico
+
+### Entorno y depuración
+
+- Emulador Android `14` / API `34`, AVD `Small_Phone_API_34`, Expo Go `57.0.9`, Appium `4.1.0` y UiAutomator2 `10.8.0`.
+- Se utilizaron ADB, `logcat`, `dumpsys camera`, `dumpsys location`, inspecciones SQLite redactadas y la escena virtual del AVD para reproducir y aislar problemas.
+- BUG-01 se explicó por la configuración del proveedor GPS del emulador y se verificó con una ubicación mock; no requirió cambios en Hazlo.
+- BUG-02 quedó como limitación del AVD: la vista previa pudo mostrar una escena, pero el JPEG capturado siguió siendo negro antes y después de copiarlo. No se añadió un workaround.
+- BUG-03 correspondía a una sincronización frágil del mock de Jest. Se corrigió el arnés para emitir `onCameraReady` al montarse, sin modificar código funcional.
+
+### Pruebas automatizadas
+
+- Jest final: **4 suites y 14 pruebas aprobadas**. Incluye autenticación, sesión nativa inválida, aislamiento web, permisos bloqueados y captura simulada.
+- Appium: **TC-01 a TC-07 y TC-08B aprobados**. **TC-08A no fue aprobado**: su único intento partió de un estado manual no conforme. La trazabilidad completa de resultados, logs y ejecución original está en [el cierre Appium](docs/evidencias/evaluacion-3/appium-cierre.md).
+- `TC-08A` y `TC-08B` son identificadores internos del runner Appium. No equivalen a las etiquetas `TC-08` de las fotografías definitivas del informe.
+
+### Comprobaciones funcionales complementarias
+
+Las siguientes capturas fotográficas son las evidencias definitivas que se presentarán en el informe académico. Complementan la matriz automatizada y no convierten `TC-08A` en una prueba Appium aprobada.
+
+| Caso del informe | Evidencia fotográfica definitiva |
+|---|---|
+| TC-01 — Inicio de sesión correcto | [Ver captura](docs/evidencias/evaluacion-3/capturas-appium/TC-01-login-exitoso.png) |
+| TC-02 — Inicio de sesión incorrecto | [Ver captura](docs/evidencias/evaluacion-3/capturas-appium/TC-02-login-incorrecto.png) |
+| TC-03 — Creación de tarea | [Ver captura](docs/evidencias/evaluacion-3/capturas-appium/TC-03-crear-tarea.png) |
+| TC-04 — Validación de campos obligatorios | [Ver captura](docs/evidencias/evaluacion-3/capturas-appium/TC-04-validacion-campos.png) |
+| TC-05 — Edición de tarea | [Ver captura](docs/evidencias/evaluacion-3/capturas-appium/TC-05-editar-tarea.png) |
+| TC-06 — Eliminación y confirmación | [Ver captura](<docs/evidencias/evaluacion-3/capturas-appium/TC-06-Eliminar tarea-confirmacion.png>) |
+| TC-07 — Persistencia después del reinicio | [Ver captura](docs/evidencias/evaluacion-3/capturas-appium/TC-07-persistencia-reinicio.png) |
+| TC-08 — Permiso de cámara | [Ver captura](docs/evidencias/evaluacion-3/capturas-appium/TC-08-perifericos-permisos-camara.png) |
+| TC-08 — Permiso de GPS | [Ver captura](docs/evidencias/evaluacion-3/capturas-appium/TC-08-perifericos-permisos-gps.png) |
+| TC-09 — Tarea guardada con fotografía y ubicación GPS | [Ver captura](<docs/evidencias/evaluacion-3/capturas-appium/TC-09-Tarea guardada con foto y GPS funcionando..png>) |
+
+La cámara se comprobó satisfactoriamente desde un dispositivo físico mediante Expo Go y las fotografías se almacenan en la aplicación. La imagen negra permanece como una limitación específica del JPEG generado por el emulador; fue investigada y no representa el resultado de la comprobación física.
+
+### Seguridad y auditorías
+
+- Expo Doctor final: **21/21 comprobaciones aprobadas**. Se corrigieron las diferencias patch de `expo`, `expo-location`, `expo-router`, `expo-splash-screen` y `expo-sqlite`; `expo-constants` quedó resuelto en la instalación compatible.
+- `npm audit` inicial: **42 vulnerabilidades** (1 crítica, 5 altas, 35 moderadas y 1 baja). Tras `npm audit fix` sin `--force`: **32 vulnerabilidades** (0 críticas, 3 altas, 29 moderadas y 0 bajas).
+- Se corrigieron las vulnerabilidades transitivas con solución compatible, incluida la crítica de `cross-spawn` y vulnerabilidades altas de `ws` y `zod`.
+
+### Vulnerabilidades pendientes y compatibilidad de dependencias
+
+Tras la auditoría de seguridad, se corrigieron 10 de las 42 vulnerabilidades inicialmente detectadas, incluida la única de carácter crítico.
+
+Las 32 vulnerabilidades restantes (3 altas y 29 moderadas) fueron revisadas, pero no se aplicaron todas las correcciones debido a las siguientes limitaciones:
+
+- **decode-uri-component y query-string:** la solución propuesta requiere actualizar Expo Router a una versión mayor.
+- **glob:** la corrección sugerida implica utilizar una versión de Jest incompatible con la configuración actual.
+- **minimatch:** la solución propuesta requiere una versión de Expo incompatible con el SDK 57.
+- **uuid:** presenta una vulnerabilidad moderada para la cual no se identificó una corrección disponible.
+
+Se decidió mantener las versiones compatibles con el entorno actual para evitar afectar la estabilidad y el funcionamiento de Hazlo.
+
+Como medida de seguimiento, se configuró una auditoría de seguridad semanal mediante GitHub Actions, que permitirá identificar nuevas vulnerabilidades y evaluar futuras correcciones compatibles.
+
+- La autenticación sigue siendo local; no hay backend, sincronización entre dispositivos ni protección frente al acceso al almacenamiento local.
+
+### Comandos de comprobación
+
+```bash
+npm test -- --runInBand
+npx tsc --noEmit
+npx expo lint
+npx expo-doctor
+npm audit
+```
+
+El runner histórico de Appium está en [`scripts/appium-e2e.mjs`](scripts/appium-e2e.mjs). No se volvió a ejecutar durante este ajuste.
+
+## 12. Conclusión
 
 Hazlo cumple el objetivo de ofrecer una primera aplicación móvil para organizar tareas mediante una interfaz sencilla. React Native y Expo permiten desarrollar y probar la experiencia móvil, TypeScript ayuda a describir la información y SQLite conserva las tareas localmente en Android e iOS; web mantiene AsyncStorage como respaldo compatible.
 
 La separación entre pantalla, lógica de tareas y almacenamiento facilita comprender la estructura del proyecto. Como mejora futura, se podrían agregar filtros o sincronización remota.
 
-## 12. Referencias
+## 13. Referencias
 
 Expo. (s. f.). *Expo SDK 57*. https://docs.expo.dev/versions/v57.0.0/
 

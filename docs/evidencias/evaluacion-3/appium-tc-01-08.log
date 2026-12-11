@@ -1,0 +1,9 @@
+[2026-12-10T20:15:04.303Z] Sesión UiAutomator2 creada contra Expo Go.
+[2026-12-10T20:16:06.626Z] TC-01 falló: No apareció el elemento accessibility id=Usuario en 20000 ms.
+[2026-12-10T20:16:16.457Z] TC-02 aprobado: Se mostró el error de credenciales y la sesión no se abrió.
+[2026-12-10T20:16:35.355Z] TC-03 aprobado: La tarea E2E TC-03 apareció en Tus tareas.
+[2026-12-10T20:17:07.995Z] TC-04 aprobado: Guardar tarea permaneció deshabilitado y se mostró la ayuda de validación.
+[2026-12-10T20:17:43.488Z] TC-05 falló: No apareció el elemento xpath=//*[@text='Guardar cambios'] en 15000 ms.
+[2026-12-10T20:18:34.917Z] TC-06 falló: Expo Go no mostró Hazlo en estado autenticado ni en pantalla de acceso.
+[2026-12-10T20:19:39.723Z] TC-07 falló: Expo Go no mostró Hazlo en estado autenticado ni en pantalla de acceso.
+[2026-12-10T20:20:31.969Z] TC-08 falló: Expo Go no mostró Hazlo en estado autenticado ni en pantalla de acceso.

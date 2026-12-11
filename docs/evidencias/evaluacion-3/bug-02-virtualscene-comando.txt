@@ -1,0 +1,6 @@
+# adb -s emulator-5554 emu help virtualscene-image
+
+Usage: virtualscene-image <wall|table> [path-to-image].
+
+# Observación
+El AVD expone una escena virtual configurable para la cámara. No se cambió la escena durante esta auditoría.

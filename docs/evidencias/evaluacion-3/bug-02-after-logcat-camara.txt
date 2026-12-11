@@ -1,0 +1,212 @@
+# Capturado: 2026-12-10T15:31:16
+# adb logcat -d -v threadtime; componentes de cámara durante la captura after
+
+12-10 15:29:11.816  9462  9462 W CXCP    : Detaching [] from UseCaseManager<CameraGraphConfigProvider<CameraId-10>> (Ignored)
+12-10 15:29:11.819  9462  9462 D ResolvedFeatureGroup: resolveFeatureGroup: sessionConfig = SessionConfig@f22596d {useCases=[Preview:M.s0-d7b3c7dc-b6a5-4a3f-b0ef-4ee971cea4e7, ImageCapture:M.Y-11374aae-f5eb-4984-8bcb-3c5ca4473b4b, ImageAnalysis:androidx.camera.core.g-f0026fd8-805e-4eeb-9dee-e9129917f560], frameRateRange=[0, 0], requiredFeatureGroup=[], preferredFeatureGroup=[], effects=[], viewPort=null}, lensFacing = 1
+12-10 15:29:11.822  9462  9462 D CameraUseCaseAdapter: addUseCases: appUseCasesToAdd = [Preview:M.s0-d7b3c7dc-b6a5-4a3f-b0ef-4ee971cea4e7, ImageCapture:M.Y-11374aae-f5eb-4984-8bcb-3c5ca4473b4b, ImageAnalysis:androidx.camera.core.g-f0026fd8-805e-4eeb-9dee-e9129917f560], featureGroup = null
+12-10 15:29:11.823  9462  9462 D CXCP    : Creating config for PREVIEW
+12-10 15:29:11.830  9462  9462 D CXCP    : Creating config for IMAGE_CAPTURE
+12-10 15:29:11.836  9462  9462 D CXCP    : Creating config for IMAGE_ANALYSIS
+12-10 15:29:11.838  9462  9462 D CXCP    : Creating config for PREVIEW
+12-10 15:29:11.839  9462  9462 D CXCP    : Creating config for IMAGE_CAPTURE
+12-10 15:29:11.839  9462  9462 D CXCP    : Creating config for IMAGE_ANALYSIS
+12-10 15:29:11.847  9462  9462 D UseCase : applyFeaturesToConfig: mFeatureGroup = null, this = ImageCapture:M.Y-11374aae-f5eb-4984-8bcb-3c5ca4473b4b
+12-10 15:29:11.859  9462  9462 D UseCase : applyFeaturesToConfig: mFeatureGroup = null, this = ImageCapture:M.Y-11374aae-f5eb-4984-8bcb-3c5ca4473b4b
+12-10 15:29:11.863  9462  9462 D UseCase : applyFeaturesToConfig: mFeatureGroup = null, this = ImageCapture:M.Y-11374aae-f5eb-4984-8bcb-3c5ca4473b4b
+12-10 15:29:11.868  9462  9462 D CXCP    : DynamicRangeResolver: Resolved dynamic range for use case M.s0-d7b3c7dc-b6a5-4a3f-b0ef-4ee971cea4e7 to no compatible HDR dynamic ranges.
+12-10 15:29:11.868  9462  9462 D CXCP    : DynamicRange@183dd8{encoding=UNSPECIFIED, bitDepth=0}
+12-10 15:29:11.868  9462  9462 D CXCP    : ->
+12-10 15:29:11.868  9462  9462 D CXCP    : DynamicRange@7e554bb{encoding=SDR, bitDepth=8}
+12-10 15:29:11.869  9462  9462 D CXCP    : resolvedDynamicRanges = {T.H0@3b85633=DynamicRange@7e554bb{encoding=SDR, bitDepth=8}, T.G0@e326df0=DynamicRange@7e554bb{encoding=SDR, bitDepth=8}, T.d1@2d79a2=DynamicRange@7e554bb{encoding=SDR, bitDepth=8}}
+12-10 15:29:11.870  9462  9462 D CXCP    : getSuggestedStreamSpecifications: isPreviewStabilizationSupported = false, isFeatureComboInvocation = false
+12-10 15:29:11.870  9462  9462 D CXCP    : resolveSpecsByCheckingMethod: checkingMethod = WITHOUT_FEATURE_COMBO
+12-10 15:29:11.870  9462  9462 D CXCP    : resolveSpecsBySettings: featureSettings = FeatureSettings(cameraMode=0, requiredMaxBitDepth=8, hasVideoCapture=false, videoStabilization=UNSPECIFIED, isUltraHdrOn=false, isHighSpeedOn=false, isFeatureComboInvocation=false, requiresFeatureComboQuery=false, targetFpsRange=[0, 0], isStrictFpsRequired=false)
+12-10 15:29:11.880  9462  9462 D CXCP    : resolveSpecsBySettings: bestSizesAndFps = BestSizesAndMaxFpsForConfigs(bestSizes=[1280x960, 640x480, 640x480], bestSizesForStreamUseCase=null, maxFpsForBestSizes=30, maxFpsForStreamUseCase=2147483647, maxFpsForAllSizes=2147483647)
+12-10 15:29:11.881  9462  9462 W CXCP    : Detaching [] from UseCaseManager<CameraGraphConfigProvider<CameraId-10>> (Ignored)
+12-10 15:29:11.890  9462  9462 D UseCase : applyFeaturesToConfig: mFeatureGroup = null, this = ImageCapture:M.Y-11374aae-f5eb-4984-8bcb-3c5ca4473b4b
+12-10 15:29:11.890  9462  9462 D ImageCapture: onSuggestedStreamSpecUpdated: primaryStreamSpec = StreamSpec{resolution=1280x960, originalConfiguredResolution=1280x960, dynamicRange=DynamicRange@7e554bb{encoding=SDR, bitDepth=8}, sessionType=0, expectedFrameRateRange=[0, 0], implementationOptions=C.a@447d487, zslDisabled=false}, secondaryStreamSpec null
+12-10 15:29:11.890  9462  9462 D ImageCapture: createPipeline(cameraId: 10, streamSpec: StreamSpec{resolution=1280x960, originalConfiguredResolution=1280x960, dynamicRange=DynamicRange@7e554bb{encoding=SDR, bitDepth=8}, sessionType=0, expectedFrameRateRange=[0, 0], implementationOptions=C.a@447d487, zslDisabled=false})
+12-10 15:29:11.895  9462  9462 D CXCP    : Attaching [Preview:M.s0-d7b3c7dc-b6a5-4a3f-b0ef-4ee971cea4e7, ImageCapture:M.Y-11374aae-f5eb-4984-8bcb-3c5ca4473b4b, ImageAnalysis:androidx.camera.core.g-f0026fd8-805e-4eeb-9dee-e9129917f560] from UseCaseManager<CameraGraphConfigProvider<CameraId-10>>
+12-10 15:29:11.897  9462  9462 D CXCP    : Prepared UseCaseGraphContext (Deferred)
+12-10 15:29:11.897  9462  9462 D CXCP    : Configured UseCaseCamera-2
+12-10 15:29:11.901  9462 10082 D CXCP    : populateSurfaceToStreamUseCaseMapping() - streamUseCaseMap = {}
+12-10 15:29:11.902  9462 10082 W CXCP    : Expected stream use case for M.N0$b@ec89afa, null cannot be set!
+12-10 15:29:11.903  9462 10082 W CXCP    : Expected stream use case for T.L0@cc0cfb4, null cannot be set!
+12-10 15:29:11.903  9462 10082 W CXCP    : Expected stream use case for T.L0@ec33223, null cannot be set!
+12-10 15:29:11.907  9462 10079 D CXCP    : Camera 10 has become available
+12-10 15:29:11.911  9462 10078 D CXCP    : Camera2CameraController(CameraGraph-2) (CameraId-10) camera status changed: CameraAvailable(camera=CameraId-10)
+12-10 15:29:11.912  9462 10078 D CXCP    : Camera2CameraController(CameraGraph-2): Not restarting. Controller state = F.D$a$f@5118de4, last camera error = null, camera availability = CameraAvailable(camera=CameraId-10), last camera priorities changed = null, current timestamp = TimestampNs(value=3987912198529).
+12-10 15:29:11.916  9462 10082 I CXCP    : CameraGraph-2 (Camera 10)
+12-10 15:29:11.916  9462 10082 I CXCP    :   Facing:    Back (Physical, Limited)
+12-10 15:29:11.916  9462 10082 I CXCP    :   Mode:      Normal
+12-10 15:29:11.916  9462 10082 I CXCP    : Outputs:
+12-10 15:29:11.916  9462 10082 I CXCP    :   Stream-4    Output-4    640x480     PRIVATE          [DynamicRangeProfile(value=1)] [StreamUseHint(value=0)]
+12-10 15:29:11.916  9462 10082 I CXCP    :   Stream-5    Output-5    1280x960    JPEG             [DynamicRangeProfile(value=1)] [StreamUseHint(value=0)]
+12-10 15:29:11.916  9462 10082 I CXCP    :   Stream-6    Output-6    640x480     YUV_420_888      [DynamicRangeProfile(value=1)] [StreamUseHint(value=0)]
+12-10 15:29:11.916  9462 10082 I CXCP    : Session Template: TEMPLATE_PREVIEW
+12-10 15:29:11.916  9462 10082 I CXCP    : Session Parameters: (None)
+12-10 15:29:11.916  9462 10082 I CXCP    : Default Template: TEMPLATE_PREVIEW
+12-10 15:29:11.916  9462 10082 I CXCP    : Default Parameters
+12-10 15:29:11.916  9462 10082 I CXCP    :   Metadata.Key(androidx.camera.camera2.pipe.captureRequestTag) android.hardware.camera2.CaptureRequest.setTag.CX
+12-10 15:29:11.916  9462 10082 I CXCP    : Required Parameters: (None)
+12-10 15:29:11.916  9462 10082 D CXCP    : Camera graph updated from CameraGraph-1 to CameraGraph-2
+12-10 15:29:11.916  9462 10082 I CXCP    : Starting CameraGraph-2
+12-10 15:29:11.916  9462 10082 D CXCP    : GraphProcessor(cameraGraph: CameraGraph-2) onGraphStarting
+12-10 15:29:11.917  9462 10082 D CXCP    : CameraGraph-2 state updated to GRAPH_STARTING
+12-10 15:29:11.917  9462 10082 D CXCP    : Updated current camera internal state to CombinedCameraState(state=OPENING, error=null)
+12-10 15:29:11.918  9462 10077 D CXCP    : PruningProcessingQueue: Pruning [RequestOpen(virtualCamera=VirtualCamera-2, sharedCameraIds=[], graphListener=GraphProcessor(cameraGraph: CameraGraph-2), isPrewarm=false, isForegroundObserver=G.L0@9b27102)]
+12-10 15:29:11.920  9462 10077 D CXCP    : PruningProcessingQueue: Processing RequestOpen(virtualCamera=VirtualCamera-2, sharedCameraIds=[], graphListener=GraphProcessor(cameraGraph: CameraGraph-2), isPrewarm=false, isForegroundObserver=G.L0@9b27102)
+12-10 15:29:11.921  9462 10077 I CXCP    : PruningCamera2DeviceManager#processRequestOpen(CameraId-10)
+12-10 15:29:11.921  9462 10077 D CXCP    : Opening CameraId-10 with retries...
+12-10 15:29:11.922  9462 10077 I CXCP    : Opening CameraId-10
+12-10 15:29:11.928  9462 10082 D CXCP    : Started Camera2CameraController(CameraGraph-2)
+12-10 15:29:11.932  9462  9462 D CXCP    : setFlashAsync: flashMode = 2, requestControl = C.Y@d4ba450
+12-10 15:29:11.936   559   833 W System.err: 	at com.android.server.camera.CameraServiceProxy$2.isCameraDisabled(CameraServiceProxy.java:622)
+12-10 15:29:11.936   559   833 W System.err: 	at android.hardware.ICameraServiceProxy$Stub.onTransact(ICameraServiceProxy.java:174)
+12-10 15:29:11.936   458   535 I CameraService: CameraService::connect call (PID 9462 "host.exp.exponent", camera ID 10) and Camera API version 2
+12-10 15:29:11.941  9462  9462 D CXCP    : Notifying [] camera control ready
+12-10 15:29:11.941  9462  9462 D ImageCapture: onCameraControlReady
+12-10 15:29:11.943  9462 10082 D CXCP    : Setting up Surfaces with UseCaseSurfaceManager
+12-10 15:29:11.944  9462 10082 D CXCP    : State3AControl.getFinalPreferredAeMode: preferAeMode = 1
+12-10 15:29:11.949  9462  9462 D CXCP    : setFlashAsync: flashMode = 2, requestControl = C.Y@d4ba450
+12-10 15:29:11.956  9462 10082 D CXCP    : Configured C.M0@fe63814
+12-10 15:29:11.957   458   535 I Camera2ClientBase: Camera 10: Opened. Client: host.exp.exponent (PID 9462, UID 10192)
+12-10 15:29:11.958   458   535 I CameraDeviceClient: CameraDeviceClient 10: Opened
+12-10 15:29:11.958   458   535 I CameraService: makeClient: Camera2 API, override to portrait 1
+12-10 15:29:11.979   559  2896 V CameraService_proxy: Disable Rotate and Crop to avoid conflicts with WM force rotation treatment.
+12-10 15:29:11.980  9462 10082 D CXCP    : UseCaseCameraRequestControlImpl#setParametersAsync: [DEFAULT] values = {CaptureRequest.Key(android.control.zoomRatio)=1.0}, optionPriority = OPTIONAL
+12-10 15:29:11.980  9462  9462 D PreviewView: Surface requested by Preview.
+12-10 15:29:11.982  9462 10083 D CXCP    : CameraId-10 has become available! Notifying listeners...
+12-10 15:29:11.982  9462 10077 D CXCP    : Camera 10 has become unavailable
+12-10 15:29:11.983  9462 10077 D CXCP    : Camera2CameraController(CameraGraph-2) (CameraId-10) camera status changed: CameraUnavailable(camera=CameraId-10)
+12-10 15:29:11.992  9462 10077 D CXCP    : Camera2CameraController(CameraGraph-2): Not restarting. Controller state = F.D$a$e@6611af1, last camera error = null, camera availability = CameraUnavailable(camera=CameraId-10), last camera priorities changed = null, current timestamp = TimestampNs(value=3987992531389).
+12-10 15:29:11.992  9462 10084 I CXCP    : Unavailable camera 10 detected
+12-10 15:29:11.992  9462 10084 I CXCP    : Loaded CameraIdList [CameraId-1, CameraId-10]
+12-10 15:29:11.992  9462 10084 D CXCP    : Emitting camera ID list: [CameraId-1, CameraId-10]
+12-10 15:29:11.993  9462 10078 D CXCP    : tryOpenCamera: openCamera() for CameraId-10 returned
+12-10 15:29:12.000  9462 10076 I CXCP    : Opened CameraId-10 in 79.118 ms
+12-10 15:29:12.001  9462 10082 D CXCP    : UseCaseCameraState#updateState: parameters = {CaptureRequest.Key(android.control.zoomRatio)=1.0}, internalParameters = {Metadata.Key(camerax.tag_bundle)=android.hardware.camera2.CaptureRequest.setTag.CX}, streams = null, template = RequestTemplate(value=1)
+12-10 15:29:12.005  9462 10077 D CXCP    : tryOpenCamera: CameraId-10 opened
+12-10 15:29:12.005  9462 10077 I CXCP    : Camera open completed: OpenCameraResult(cameraState=CameraState-2, errorCode=null)
+12-10 15:29:12.006  9462 10077 I CXCP    : PruningCameraDeviceManager: CameraId-10 opened successfully
+12-10 15:29:12.009  9462 10082 D CXCP    : UseCaseCameraRequestControlImpl#setParametersAsync: [DEFAULT] values = {CaptureRequest.Key(android.control.aeExposureCompensation)=0}, optionPriority = OPTIONAL
+12-10 15:29:12.009  9462 10082 D CXCP    : UseCaseCameraState#updateState: parameters = {CaptureRequest.Key(android.control.aeExposureCompensation)=0, CaptureRequest.Key(android.control.zoomRatio)=1.0}, internalParameters = {Metadata.Key(camerax.tag_bundle)=android.hardware.camera2.CaptureRequest.setTag.CX}, streams = null, template = RequestTemplate(value=1)
+12-10 15:29:12.010  9462 10082 D CXCP    : UseCaseCameraRequestControlImpl#updateCamera2ConfigAsync
+12-10 15:29:12.010  9462 10082 D CXCP    : UseCaseCameraState#updateState: parameters = {CaptureRequest.Key(android.control.aeExposureCompensation)=0, CaptureRequest.Key(android.control.zoomRatio)=1.0}, internalParameters = {Metadata.Key(camerax.tag_bundle)=android.hardware.camera2.CaptureRequest.setTag.CX}, streams = null, template = RequestTemplate(value=1)
+12-10 15:29:12.010  9462 10082 D CXCP    : UseCaseCameraRequestControlImpl: Building SessionConfig...
+12-10 15:29:12.011  9462 10082 D CXCP    : UseCaseCameraRequestControlImpl: SessionConfig built. Updating state...
+12-10 15:29:12.012  9462 10082 D CXCP    : UseCaseCameraRequestControlImpl: State update processing.
+12-10 15:29:12.016  9462 10082 D CXCP    : UseCaseCameraState#updateState: parameters = {CaptureRequest.Key(android.control.aeExposureCompensation)=0, CaptureRequest.Key(android.control.zoomRatio)=1.0}, internalParameters = {Metadata.Key(camerax.tag_bundle)=android.hardware.camera2.CaptureRequest.setTag.CX}, streams = [Stream-4], template = RequestTemplate(value=1)
+12-10 15:29:12.019  9462 10082 D CXCP    : Update RepeatingRequest: Request(streams=[Stream-4], template=RequestTemplate(value=1))@a7ef75f
+12-10 15:29:12.020  9462  9462 D PreviewView: Preview transformation info updated. TransformationInfo{getCropRect=Rect(0, 0 - 640, 480), getRotationDegrees=90, getTargetRotation=-1, hasCameraTransform=true, getSensorToBufferTransform=Matrix{[0.5, 0.0, -0.0][0.0, 0.5, -0.0][0.0, 0.0, 1.0]}, isMirroring=false}
+12-10 15:29:12.021  9462  9462 D PreviewTransform: Transformation info set: TransformationInfo{getCropRect=Rect(0, 0 - 640, 480), getRotationDegrees=90, getTargetRotation=-1, hasCameraTransform=true, getSensorToBufferTransform=Matrix{[0.5, 0.0, -0.0][0.0, 0.5, -0.0][0.0, 0.0, 1.0]}, isMirroring=false} 640x480 false
+12-10 15:29:12.026  9462 10082 D CXCP    : State3AControl.getFinalPreferredAeMode: preferAeMode = 1
+12-10 15:29:12.028  9462 10082 D CXCP    : UseCaseCameraRequestControlImpl#setParametersAsync: [DEFAULT] values = {CaptureRequest.Key(android.control.aeMode)=1, CaptureRequest.Key(android.control.afMode)=1, CaptureRequest.Key(android.control.awbMode)=1}, optionPriority = OPTIONAL
+12-10 15:29:12.031  9462 10082 D CXCP    : UseCaseCameraState#updateState: parameters = {CaptureRequest.Key(android.control.aeExposureCompensation)=0, CaptureRequest.Key(android.control.aeMode)=1, CaptureRequest.Key(android.control.afMode)=1, CaptureRequest.Key(android.control.awbMode)=1, CaptureRequest.Key(android.control.zoomRatio)=1.0}, internalParameters = {Metadata.Key(camerax.tag_bundle)=android.hardware.camera2.CaptureRequest.setTag.CX}, streams = null, template = RequestTemplate(value=1)
+12-10 15:29:12.043  9462 10082 D CXCP    : Update RepeatingRequest: Request(streams=[Stream-4], template=RequestTemplate(value=1))@3c5aa7b
+12-10 15:29:12.044  9462 10082 D CXCP    : UseCaseCameraState: Updating 3A modes: AE(AeMode(value=1), changed=true), AF(AfMode(value=1), changed=true), AWB(AwbMode(value=1), changed=true)
+12-10 15:29:12.048  9462 10082 D CXCP    : Controller3A#update3A: cancelling previous request null
+12-10 15:29:12.050  9462 10082 D CXCP    : UseCaseCameraRequestControlImpl#updateCamera2ConfigAsync
+12-10 15:29:12.050  9462 10082 D CXCP    : UseCaseCameraState#updateState: parameters = {CaptureRequest.Key(android.control.aeExposureCompensation)=0, CaptureRequest.Key(android.control.aeMode)=1, CaptureRequest.Key(android.control.afMode)=1, CaptureRequest.Key(android.control.awbMode)=1, CaptureRequest.Key(android.control.zoomRatio)=1.0}, internalParameters = {Metadata.Key(camerax.tag_bundle)=android.hardware.camera2.CaptureRequest.setTag.CX}, streams = null, template = RequestTemplate(value=1)
+12-10 15:29:12.051  9462 10082 D CXCP    : Update RepeatingRequest: Request(streams=[Stream-4], template=RequestTemplate(value=1))@b3d4098
+12-10 15:29:12.052  9462 10082 D CXCP    : UseCaseCameraRequestControlImpl#setParametersAsync: [DEFAULT] values = {CaptureRequest.Key(android.control.zoomRatio)=1.0}, optionPriority = OPTIONAL
+12-10 15:29:12.053  9462 10082 D CXCP    : UseCaseCameraState#updateState: parameters = {CaptureRequest.Key(android.control.aeExposureCompensation)=0, CaptureRequest.Key(android.control.aeMode)=1, CaptureRequest.Key(android.control.afMode)=1, CaptureRequest.Key(android.control.awbMode)=1, CaptureRequest.Key(android.control.zoomRatio)=1.0}, internalParameters = {Metadata.Key(camerax.tag_bundle)=android.hardware.camera2.CaptureRequest.setTag.CX}, streams = null, template = RequestTemplate(value=1)
+12-10 15:29:12.057  9462 10082 D CXCP    : Update RepeatingRequest: Request(streams=[Stream-4], template=RequestTemplate(value=1))@5300f1
+12-10 15:29:12.058  9462 10082 D CXCP    : UseCaseCameraRequestControlImpl#setParametersAsync: [DEFAULT] values = {CaptureRequest.Key(android.control.aeMode)=1, CaptureRequest.Key(android.control.afMode)=1, CaptureRequest.Key(android.control.awbMode)=1}, optionPriority = OPTIONAL
+12-10 15:29:12.063  9462 10082 D CXCP    : UseCaseCameraState#updateState: parameters = {CaptureRequest.Key(android.control.aeExposureCompensation)=0, CaptureRequest.Key(android.control.aeMode)=1, CaptureRequest.Key(android.control.afMode)=1, CaptureRequest.Key(android.control.awbMode)=1, CaptureRequest.Key(android.control.zoomRatio)=1.0}, internalParameters = {Metadata.Key(camerax.tag_bundle)=android.hardware.camera2.CaptureRequest.setTag.CX}, streams = null, template = RequestTemplate(value=1)
+12-10 15:29:12.066  9462 10082 D CXCP    : Update RepeatingRequest: Request(streams=[Stream-4], template=RequestTemplate(value=1))@90704d6
+12-10 15:29:12.263  9462 10076 D CXCP    : Configured Surface(name=null)/@0x4dcf7c5 for Stream-4
+12-10 15:29:12.264  9462 10076 I CXCP    : Configured Stream-4 with Surface(name=null)/@0x4dcf7c5
+12-10 15:29:12.264  9462 10076 D CXCP    : SurfaceActive M.N0$b@ec89afa in C.U0@8650228
+12-10 15:29:12.264  9462 10076 D CXCP    : Configured Surface(name=null)/@0xcf1b51a for Stream-5
+12-10 15:29:12.264  9462 10076 I CXCP    : Configured Stream-5 with Surface(name=null)/@0xcf1b51a
+12-10 15:29:12.264  9462 10076 D CXCP    : SurfaceActive T.L0@cc0cfb4 in C.U0@8650228
+12-10 15:29:12.264  9462 10076 D CXCP    : Configured Surface(name=null)/@0x434384b for Stream-6
+12-10 15:29:12.264  9462 10076 I CXCP    : Configured Stream-6 with Surface(name=null)/@0x434384b
+12-10 15:29:12.264  9462 10076 D CXCP    : SurfaceActive T.L0@ec33223 in C.U0@8650228
+12-10 15:29:12.265  9462 10076 I CXCP    : Surface setup complete
+12-10 15:29:12.286  9462 10080 I CXCP    : Creating CameraCaptureSession from CameraId-10 using CaptureSessionState-2 with {Stream-4=Surface(name=null)/@0x4dcf7c5, Stream-5=Surface(name=null)/@0xcf1b51a, Stream-6=Surface(name=null)/@0x434384b}
+12-10 15:29:12.354   345   388 D camera.provider.ranchu: CameraDeviceSession:configureStreams:176 cfg={ .streams.size=3, .operationMode=0, .cfg.sessionParams.size()=64,  .streamConfigCounter=1, .multiResolutionInputImage=false }
+12-10 15:29:12.354   345   388 D camera.provider.ranchu: CameraDeviceSession:configureStreams:199 stream={ .id=0, .streamType=0, .width=640, .height=480, .format=IMPLEMENTATION_DEFINED, .usage=0x900, .dataSpace={ .low=0x0, .s=0, .t=0, .r=0 }, .rotation=0, .physicalCameraId='', .bufferSize=0, .groupId=-1, .dynamicRangeProfile=0x1 }
+12-10 15:29:12.354   345   388 D camera.provider.ranchu: CameraDeviceSession:configureStreams:199 stream={ .id=1, .streamType=0, .width=1280, .height=960, .format=BLOB, .usage=0x3, .dataSpace={ .low=0x0, .s=2, .t=3, .r=1 }, .rotation=0, .physicalCameraId='', .bufferSize=1228808, .groupId=-1, .dynamicRangeProfile=0x1 }
+12-10 15:29:12.354   345   388 D camera.provider.ranchu: CameraDeviceSession:configureStreams:199 stream={ .id=2, .streamType=0, .width=640, .height=480, .format=YCBCR_420_888, .usage=0x3, .dataSpace={ .low=0x0, .s=2, .t=3, .r=1 }, .rotation=0, .physicalCameraId='', .bufferSize=0, .groupId=-1, .dynamicRangeProfile=0x1 }
+12-10 15:29:12.385   458   535 D Camera3-Device: Set real time priority for request queue thread (tid 10426)
+12-10 15:29:12.386  9462 10076 D CXCP    : CaptureSessionState-2 Configured
+12-10 15:29:12.386  9462 10076 D CXCP    : CaptureSessionState-2 Ready
+12-10 15:29:12.386  9462 10080 D CXCP    : CXCP#createCaptureSession-10 - 99.397 ms
+12-10 15:29:12.386  9462 10080 I CXCP    : Configured CaptureSessionState-2 in 100.526 ms
+12-10 15:29:12.386  9462 10080 D CXCP    : GraphProcessor(cameraGraph: CameraGraph-2) onGraphStarted
+12-10 15:29:12.389  9462 10080 D CXCP    : CameraGraph-2 state updated to GRAPH_STARTED
+12-10 15:29:12.389  9462 10080 D CXCP    : Updated current camera internal state to CombinedCameraState(state=OPEN, error=null)
+12-10 15:29:12.390  9462 10080 D CXCP    : Building CaptureRequest for Request(streams=[Stream-4], template=RequestTemplate(value=1))@90704d6
+12-10 15:29:12.390  9462 10080 D CXCP    : CXCP#createCaptureRequest-10 - 0.244 ms
+12-10 15:29:12.414  9462 10080 D CXCP    : GraphRequestProcessor-2 submitting Camera2CaptureSequence-2
+12-10 15:29:12.469  9462 10082 D CXCP    : CaptureSessionState-2 Active
+12-10 15:29:12.469  9462 10080 D CXCP    : CXCP#setRepeatingRequest-10 - 28.191 ms
+12-10 15:29:12.469  9462 10080 D CXCP    : GraphRequestProcessor-2 submitted Camera2CaptureSequence-2
+12-10 15:29:36.726  9462 10049 E BufferQueueProducer: [SurfaceView[host.exp.exponent/host.exp.exponent.experience.ExperienceActivity]#11(BLAST Consumer)11](id:24f600000011,api:4,p:458,c:9462) queueBuffer: BufferQueue has been abandoned
+12-10 15:29:36.728   458   535 E Camera3-OutputStream: returnBufferCheckedLocked: Stream 0: Error queueing buffer to native window: No such device (-19)
+12-10 15:29:36.753  9462  9477 E BufferQueueProducer: [SurfaceView[host.exp.exponent/host.exp.exponent.experience.ExperienceActivity]#11(BLAST Consumer)11](id:24f600000011,api:4,p:458,c:9462) dequeueBuffer: BufferQueue has been abandoned
+12-10 15:29:36.753   458 10426 E Camera3-OutputStream: getBufferLockedCommon: Stream 0: Can't dequeue next output buffer: No such device (-19)
+12-10 15:29:36.809  9462  9462 D ImageCapture: clearPipeline
+12-10 15:29:36.810  9462  9462 D CXCP    : Detaching [Preview:M.s0-d7b3c7dc-b6a5-4a3f-b0ef-4ee971cea4e7, ImageCapture:M.Y-11374aae-f5eb-4984-8bcb-3c5ca4473b4b, ImageAnalysis:androidx.camera.core.g-f0026fd8-805e-4eeb-9dee-e9129917f560] from UseCaseManager<CameraGraphConfigProvider<CameraId-10>>
+12-10 15:29:36.811  9462  9462 D CXCP    : LowLightBoostControl#setLowLightBoostAsync: lowLightBoost = false
+12-10 15:29:36.811  9462  9462 D CXCP    : setFlashAsync: flashMode = 2, requestControl = null
+12-10 15:29:36.811  9462  9462 D CXCP    : setFlashAsync: flashMode = 2, requestControl = null
+12-10 15:29:36.818  9462  9462 D CXCP    : reset: videoUsage = 0
+12-10 15:29:36.818  9462 10076 D CXCP    : UseCaseCameraRequestControl: closed
+12-10 15:29:36.819  9462 10076 D CXCP    : Closing UseCaseCamera-2
+12-10 15:29:36.820  9462 10076 I CXCP    : Closing CameraGraph-2
+12-10 15:29:36.821  9462 10078 D CXCP    : Closing GraphRequestProcessor-2
+12-10 15:29:36.822  9462 10077 D CXCP    : Closing GraphRequestProcessor-2
+12-10 15:29:36.824  9462 10076 D CXCP    : Closed Camera2CameraController(CameraGraph-2)
+12-10 15:29:36.826  9462  9462 W CXCP    : Attach [] from UseCaseManager<CameraGraphConfigProvider<CameraId-10>> (Ignored)
+12-10 15:29:36.826  9462  9462 W CXCP    : Detaching [] from UseCaseManager<CameraGraphConfigProvider<CameraId-10>> (Ignored)
+12-10 15:29:36.839  9462  9477 E BufferQueueProducer: [SurfaceView[host.exp.exponent/host.exp.exponent.experience.ExperienceActivity]#11(BLAST Consumer)11](id:24f600000011,api:4,p:458,c:9462) queueBuffer: BufferQueue has been abandoned
+12-10 15:29:36.839   458   458 E Camera3-OutputStream: returnBufferCheckedLocked: Stream 0: Error queueing buffer to native window: No such device (-19)
+12-10 15:29:36.869  9462  9477 E BufferQueueProducer: [SurfaceView[host.exp.exponent/host.exp.exponent.experience.ExperienceActivity]#11(BLAST Consumer)11](id:24f600000011,api:4,p:458,c:9462) queueBuffer: BufferQueue has been abandoned
+12-10 15:29:36.873  9462 10079 D CXCP    : GraphProcessor(cameraGraph: CameraGraph-2) onGraphStopping
+12-10 15:29:36.873  9462 10079 D CXCP    : CameraGraph-2 state updated to GRAPH_STOPPING
+12-10 15:29:36.873  9462 10079 D CXCP    : Updated current camera internal state to CombinedCameraState(state=CLOSING, error=null)
+12-10 15:29:36.874  9462 10079 D CXCP    : CaptureSessionState-2 Shutdown
+12-10 15:29:36.875  9462 10096 D CXCP    : Camera2CaptureSequenceProcessor-2#stopRepeating
+12-10 15:29:36.875  9462 10096 D CXCP    : CXCP#stopRepeating-10 - 0.009 ms
+12-10 15:29:36.875  9462 10096 D CXCP    : Camera2CaptureSequenceProcessor-2#abortCaptures
+12-10 15:29:36.946  9462 10433 E BufferQueueProducer: [SurfaceView[host.exp.exponent/host.exp.exponent.experience.ExperienceActivity]#11(BLAST Consumer)11](id:24f600000011,api:4,p:458,c:9462) queueBuffer: BufferQueue has been abandoned
+12-10 15:29:36.954  9462 10096 D CXCP    : CXCP#abortCaptures-10 - 78.982 ms
+12-10 15:29:36.963  9462 10083 D CXCP    : Closing capture session for CaptureSessionState-2
+12-10 15:29:36.965  9462 10079 D CXCP    : GraphProcessor(cameraGraph: CameraGraph-2) onGraphStopped
+12-10 15:29:36.967  9462 10079 D CXCP    : CameraGraph-2 state updated to GRAPH_STOPPED
+12-10 15:29:36.968  9462 10079 D CXCP    : Updated current camera internal state to CombinedCameraState(state=CLOSED, error=null)
+12-10 15:29:36.972  9462 10079 I CXCP    : Disconnecting VirtualCamera-2
+12-10 15:29:36.976  9462 10076 D CXCP    : CaptureSessionState-2 Ready
+12-10 15:29:36.976  9462 10076 D CXCP    : CaptureSessionState-2 Closed
+12-10 15:29:36.976  9462 10076 D CXCP    : CaptureSessionState-2 session finalizing
+12-10 15:29:36.976  9462 10076 D CXCP    : Finalizing CaptureSessionState-2
+12-10 15:29:36.977  9462 10076 D CXCP    : SurfaceInactive M.N0$b@ec89afa in C.U0@8650228
+12-10 15:29:36.979  9462 10076 D CXCP    : SurfaceInactive T.L0@cc0cfb4 in C.U0@8650228
+12-10 15:29:36.981  9462 10076 D CXCP    : SurfaceInactive T.L0@ec33223 in C.U0@8650228
+12-10 15:29:36.981  9462 10076 D CXCP    : C.U0@8650228 remove surface listener
+12-10 15:29:36.982  9462 10079 D CXCP    : Camera2CameraController(CameraGraph-2) is closed
+12-10 15:29:36.983  9462 10079 D CXCP    : Camera2CameraController(CameraGraph-2) finalized
+12-10 15:29:36.990   345   388 D camera.provider.ranchu: CameraDeviceSession:configureStreams:176 cfg={ .streams.size=1, .operationMode=0, .cfg.sessionParams.size()=64,  .streamConfigCounter=2, .multiResolutionInputImage=false }
+12-10 15:29:36.990   345   388 D camera.provider.ranchu: CameraDeviceSession:configureStreams:199 stream={ .id=3, .streamType=0, .width=320, .height=240, .format=IMPLEMENTATION_DEFINED, .usage=0x800, .dataSpace={ .low=0x0, .s=0, .t=0, .r=0 }, .rotation=0, .physicalCameraId='', .bufferSize=0, .groupId=-1, .dynamicRangeProfile=0x1 }
+12-10 15:29:37.055   458   535 D Camera3-Device: Set real time priority for request queue thread (tid 10426)
+12-10 15:29:37.976  9462 10078 D CXCP    : PruningProcessingQueue: Pruning [RequestClose(activeCamera=ActiveCamera(cameraId=CameraId-10)@7df93b9)]
+12-10 15:29:37.977  9462 10078 D CXCP    : PruningProcessingQueue: Processing RequestClose(activeCamera=ActiveCamera(cameraId=CameraId-10)@7df93b9)
+12-10 15:29:37.977  9462 10078 I CXCP    : PruningCamera2DeviceManager#processRequestClose(CameraId-10)
+12-10 15:29:37.977  9462 10078 D CXCP    : handleQuirksBeforeClosing(android.hardware.camera2.impl.CameraDeviceImpl@38f443e)
+12-10 15:29:37.977  9462 10078 D CXCP    : CaptureSessionState-2 session disconnecting
+12-10 15:29:37.977  9462 10078 D CXCP    : closeCameraDevice(10)
+12-10 15:29:37.990  9462 10092 I CXCP    : Closing Camera 10
+12-10 15:29:38.005   458   535 D Camera2ClientBase: Camera 10: start to disconnect
+12-10 15:29:38.005   458   535 D Camera2ClientBase: Camera 10: serializationLock acquired
+12-10 15:29:38.005   458   535 D Camera2ClientBase: Camera 10: Shutting down
+12-10 15:29:38.005   458   535 D Camera2ClientBase: Camera 10: start to cacheDump
+12-10 15:29:38.022   458   535 I Camera3-Device: disconnectImpl: E
+12-10 15:29:38.063   458   535 I Camera3-Device: disconnectImpl: X
+12-10 15:29:38.089  9462 10084 D CXCP    : Emitting camera ID list: [CameraId-1, CameraId-10]
+12-10 15:29:38.091   458   535 I CameraService: disconnect: Disconnected client for camera 10 for PID 9462
+12-10 15:29:38.091  9462 10092 D CXCP    : CXCP#CameraDevice-10#close - 100.818 ms
+12-10 15:29:38.092  9462 10082 D CXCP    : CameraId-10: onClosed
+12-10 15:29:38.092  9462 10082 D CXCP    : CameraState-2: onFinalized

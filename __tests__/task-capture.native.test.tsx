@@ -10,7 +10,15 @@ const mockTakePictureAsync = jest.fn();
 const mockCopy = jest.fn();
 const mockCreateDirectory = jest.fn();
 const mockGetCurrentPositionAsync = jest.fn();
-let mockOnCameraReady: (() => void) | undefined;
+jest.mock('react-native/Libraries/Modal/Modal', () => {
+  const React = require('react');
+
+  return {
+    __esModule: true,
+    default: ({ visible, children }: { visible: boolean; children: unknown }) =>
+      visible ? React.createElement(React.Fragment, null, children) : null,
+  };
+});
 
 jest.mock('expo-camera', () => {
   const React = require('react');
@@ -19,10 +27,12 @@ jest.mock('expo-camera', () => {
   return {
     CameraView: React.forwardRef(
       (props: { onCameraReady?: () => void }, ref: Ref<{ takePictureAsync: typeof mockTakePictureAsync }>) => {
-      mockOnCameraReady = props.onCameraReady;
-      React.useImperativeHandle(ref, () => ({ takePictureAsync: mockTakePictureAsync }));
-      return React.createElement(View, { testID: 'camera-view' });
-    }),
+        React.useEffect(() => {
+          props.onCameraReady?.();
+        }, [props.onCameraReady]);
+        React.useImperativeHandle(ref, () => ({ takePictureAsync: mockTakePictureAsync }));
+        return React.createElement(View, { testID: 'camera-view' });
+      }),
     useCameraPermissions: () => [mockCameraPermission, mockRequestCameraPermission],
   };
 });
@@ -72,12 +82,27 @@ describe('captura de periféricos', () => {
     mockTakePictureAsync.mockReset();
     mockCopy.mockReset();
     mockCreateDirectory.mockReset();
-    mockOnCameraReady = undefined;
     mockGetCurrentPositionAsync.mockReset();
     mockUseForegroundPermissions.mockReturnValue([
       mockLocationPermission,
       mockRequestLocationPermission,
     ]);
+  });
+
+  test('informa un permiso de cámara bloqueado y muestra ajustes', async () => {
+    mockCameraPermission = { granted: false, canAskAgain: false };
+    mockRequestCameraPermission.mockResolvedValue(mockCameraPermission);
+    const onChange = jest.fn();
+
+    const view = await render(<TaskCapture disabled={false} value={{}} onChange={onChange} />);
+    await act(async () => {
+      fireEvent.press(view.getByText('Adjuntar foto'));
+    });
+
+    expect(await view.findByText(/El permiso de cámara está bloqueado/)).toBeTruthy();
+
+    expect(await view.findByText('Abrir ajustes')).toBeTruthy();
+    expect(onChange).not.toHaveBeenCalled();
   });
 
   test('asocia una foto después de capturarla', async () => {
@@ -87,10 +112,6 @@ describe('captura de periféricos', () => {
     const view = await render(<TaskCapture disabled={false} value={{}} onChange={onChange} />);
     await act(async () => {
       fireEvent.press(view.getByText('Adjuntar foto'));
-    });
-    await waitFor(() => expect(mockOnCameraReady).toEqual(expect.any(Function)));
-    await act(async () => {
-      mockOnCameraReady?.();
     });
     const captureButton = await view.findByText('Tomar foto');
     await act(async () => {

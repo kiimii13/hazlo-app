@@ -1,4 +1,4 @@
-# Hazlo — brief de producto (Evaluación 2)
+# Hazlo — brief de producto (Evaluación 3)
 
 ## 1. Resumen
 
@@ -129,3 +129,38 @@ Para una entrega posterior quedan:
 - [MVP.md](MVP.md): criterios de aceptación y límites de la primera entrega.
 
 Estos documentos describen la primera entrega, la autenticación local y las capacidades de cámara y ubicación implementadas en la Evaluación 2; deberán alinearse con la implementación cuando se desarrollen las demás capacidades planificadas.
+
+## 10. Evaluación 3 — cierre documental y técnico
+
+### Objetivo
+
+Documentar la configuración, depuración, pruebas automatizadas, seguridad y limitaciones observadas durante la Evaluación 3, sin ampliar el alcance funcional de Hazlo.
+
+### Alcance ejecutado
+
+- Se utilizó Android `14` / API `34`, AVD `Small_Phone_API_34`, Expo Go `57.0.9`, Appium `4.1.0` y UiAutomator2 `10.8.0`.
+- Se revisaron autenticación local, sesiones, aislamiento por usuario, permisos, persistencia, cámara, ubicación y dependencias.
+- Se conservaron las pruebas Jest y se ejecutaron los casos Appium ya documentados. No se repitió Appium durante este cierre.
+
+### Rúbrica y resultados
+
+| Indicador | Resultado documentado |
+|---|---|
+| Configuración de emuladores | AVD Android 14 operativo y ADB verificado. El JPEG negro se mantiene como limitación específica del emulador. |
+| Técnicas de depuración | BUG-01 se aisló en el proveedor GPS del emulador; BUG-02 se aisló en la captura JPEG del AVD; BUG-03 se corrigió en el arnés Jest. |
+| Pruebas automatizadas | Jest: 4 suites y 14 pruebas aprobadas. Appium: TC-01 a TC-07 y TC-08B aprobados; TC-08A no aprobado por estado manual no conforme. |
+
+Las fotografías definitivas del informe son comprobaciones funcionales complementarias: TC-01, TC-02, TC-03, TC-04, TC-05, TC-06, TC-07, los dos permisos de TC-08 y TC-09. No modifican la matriz Appium ni convierten TC-08A en una prueba automatizada aprobada.
+
+### Seguridad y auditorías
+
+La autenticación continúa siendo local: SQLite en Android/iOS, SecureStore para la sesión nativa y AsyncStorage en web. Las pruebas adicionales cubrieron credenciales fuera de regla, sesión nativa inválida, permiso de cámara bloqueado y aislamiento web por usuario. Expo Doctor finalizó con 21/21 comprobaciones aprobadas tras corregir las versiones patch compatibles. `npm audit` pasó de 42 vulnerabilidades (1 crítica, 5 altas, 35 moderadas y 1 baja) a 32 (0 críticas, 3 altas, 29 moderadas y 0 bajas) después de `npm audit fix` sin `--force`. Las vulnerabilidades restantes requieren cambios mayores o no tienen solución disponible. La auditoría semanal quedó automatizada en `.github/workflows/security-audit.yml`.
+
+### Limitaciones y evidencias
+
+- No existe backend ni sincronización entre dispositivos.
+- La cámara se comprobó satisfactoriamente desde un dispositivo físico mediante Expo Go; la imagen negra permanece como limitación del JPEG generado por el emulador.
+- La protección local no cubre extracción del almacenamiento del dispositivo ni acceso a las herramientas del navegador.
+- Las evidencias consolidadas se encuentran en `evidencias/evaluacion-3/`, especialmente `appium-cierre.md`, las capturas definitivas de `capturas-appium/`, `jest-seguridad-final-3.txt`, `expo-doctor-actual.txt` y `npm-audit-actual-puro.json`; el workflow periódico está en `.github/workflows/security-audit.yml`.
+
+No se modificó código funcional ni se eliminaron scripts de pruebas durante el cierre documental. No se realizaron commits ni push.

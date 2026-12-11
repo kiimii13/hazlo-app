@@ -1,0 +1,20 @@
+{
+  "case": "TC-01",
+  "attempt": "1",
+  "manualState": false,
+  "device": "emulator-5554",
+  "android": "14 / API 34",
+  "appium": "4.1.0",
+  "driver": "uiautomator2@10.8.0",
+  "screenshots": "docs/evidencias/evaluacion-3/capturas-appium/individual/TC-01/intento-1",
+  "results": [
+    {
+      "id": "TC-01",
+      "name": "login-exitoso",
+      "expected": "La sesión válida muestra la pantalla principal de Hazlo.",
+      "status": "aprobado",
+      "obtained": "Se mostró Nueva tarea, el usuario admin y Cerrar sesión.",
+      "screenshot": "TC-01-login-exitoso.png"
+    }
+  ]
+}

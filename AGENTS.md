@@ -62,3 +62,12 @@ Mantén la memoria clara y breve. No guardes contraseñas, claves ni otros datos
 - Si la memoria contradice el código actual, verifica el proyecto y actualiza la memoria con la información correcta.
 - No sobrescribas cambios existentes sin revisarlos.
 - Comunícate en español y escribe el código en inglés.
+
+## Evaluación III — cierre documental y técnico
+
+- Ejecutar únicamente el cierre documental y las comprobaciones finales; no agregar funcionalidades, modificar código funcional, generar compilaciones nativas ni realizar commits o push sin autorización.
+- Mantener las cinco etapas de `PLAN.md` como registro del proceso: auditoría y planificación; emuladores y compatibilidad; depuración, rendimiento y estabilidad; Appium y pruebas E2E; auditoría final, evidencias, documentación y GitHub.
+- Conservar y verificar las pruebas Jest existentes. No repetir Appium durante este cierre; utilizar los resultados ya obtenidos y distinguir los casos aprobados de los no completados.
+- Mantener la auditoría de autenticación, sesiones, almacenamiento de credenciales, aislamiento por usuario, validación de entradas y permisos de cámara y ubicación. No guardar secretos, contraseñas, hashes ni datos personales en documentación.
+- Ejecutar `npx tsc --noEmit`, `npx expo lint`, `npm test -- --runInBand`, `npx expo-doctor` y `npm audit` sin aplicar correcciones automáticas. Registrar resultados reales, incluidos fallos y limitaciones.
+- Usar `docs/BRIEF.md` para el alcance y la rúbrica, `PLAN.md` para las etapas y criterios, y `docs/MEMORY.md` para decisiones, hallazgos, comprobaciones y pendientes.
